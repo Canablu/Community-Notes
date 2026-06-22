@@ -1,0 +1,154 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #1a1a1a;
+    color: #fff;
+    font-size: 16px;
+    padding: 50px 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.welcome-msg {
+    background: linear-gradient(90deg, #ffca00, #ff9e00, #ff9e00);
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.submit-title, .all-posts-title {
+    background: linear-gradient(90deg, #ffca00, #ff9e00, #ff9e00);
+    -webkit-text-fill-color: transparent;
+    text-align: center;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.post-textarea {
+    width: 90%;
+    max-width: 500px;
+    padding: 12px;
+    border: 1px solid #ff9e00;
+    background-color: #333;
+    color: #fff;
+    border-radius: 5px;
+    transition: border-color 0.3s ease;
+}
+
+.post-textarea:focus {
+    border-color: #ffba00;
+    outline: none;
+}
+
+.submit-btn {
+    background-color: #ff9e00;
+    color: #212121;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 100px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-weight: bold;
+}
+
+.submit-btn:hover {
+    background-color: #ffba00;
+}
+
+.posts-table {
+    width: 100%;
+    max-width: 600px;
+    margin: auto;
+    border-collapse: collapse;
+    background-color: #212121;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.post-row:nth-child(even) {
+    background-color: #2a2a2a;
+}
+
+.post-row:hover {
+    background-color: #333;
+    transition: background-color 0.3s ease;
+}
+
+.post-username {
+    background: linear-gradient(90deg, #ffca00, #ff9e00, #ff9e00);
+
+    font-weight: bold;
+    padding: 10px;
+}
+
+.post-content {
+    background: linear-gradient(90deg, #ffffff, #ff9e00, #ff9e00);
+    padding: 10px;
+}
+
+.like-btn, .dislike-btn {
+    padding: 8px 16px;
+    margin: 4px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-weight: bold;
+}
+
+.like-btn {
+    background-color: #ff9e00;
+    color: white;
+}
+
+.like-btn:hover {
+    background-color: #ffba00;
+}
+
+.dislike-btn {
+    background-color: #f44336;
+    color: white;
+}
+
+.dislike-btn:hover {
+    background-color: #da190b;
+}
+
+.logout-link {
+    color: #f44336;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none; 
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+.logout-container {
+    font-family: 'Arial' sans-serif;
+    display: flex;
+    background-color: #f44336;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.logout-link:hover {
+    background-color: #da190b;
+    
+}
+
+.no-posts-msg {
+    background: linear-gradient(90deg, #ffca00, #ffffff, #ff9e00);
+    -webkit-text-fill-color: transparent;
+    text-align: center;
+    font-style: italic;
+}
+
+.footer {
+    text-align: center;
+    color: rgb(1, 58, 144);
+    border-top: 2px linear-gradient(90deg, #ffca00, #ffffff, #ff9e00;
+    padding: 10px 0;
+    position: fixed;
+    margin-bottom: 0px;
+    weight: center; 
+}

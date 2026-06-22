@@ -1,0 +1,118 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background: #1a1a1a; /* dark background */
+    color: #fff; /* white text for contrast */
+    font-size: 16px;
+    padding: 50px 0;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.box {
+    background: #212121 !important;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.5);
+    width: 350px;
+}
+
+.form-box {
+    background: #333; /* slightly lighter background */
+    border-radius: 10px;
+    padding: 20px;
+}
+
+header {
+    font-size: 24px;
+    text-align: center;
+    color: #ff9e00; /* cyberpunk orange */
+    margin-bottom: 30px;
+}
+
+.field {
+    margin-bottom: 20px;
+}
+
+.field input {
+    width: 100%;
+    padding: 12px;
+    background: #444; /* dark gray background for inputs */
+    border: 1px solid #ff9e00; /* orange border */
+    border-radius: 5px;
+    color: #fff;
+    font-size: 14px;
+    transition: border-color 0.3s ease;
+}
+
+.field input:focus {
+    border-color: #ffca00; /* brighter yellow when focused */
+    outline: none;
+}
+
+input[type="submit"].btn {
+    background: #ff9e00; /* orange button */
+    color: #212121; /* black text */
+    border: none;
+    padding: 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+input[type="submit"].btn:hover {
+    background: #ffca00; /* yellow on hover */
+}
+
+.links {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.links a {
+    color: #ff9e00;
+    text-decoration: none;
+}
+
+.links a:hover {
+    text-decoration: underline;
+}
+
+.message {
+    text-align: center;
+    font-size: 18px;
+    color: #ffca00; /* yellow message color */
+    margin: 10px 0;
+}
+
+.btn {
+     background: #ff9e00; /* orange button */
+    color: #212121; /* black text */
+    border: none;
+    padding: 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
